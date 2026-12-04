@@ -1,0 +1,6080 @@
+{
+ "set": "dev",
+ "games": [
+  "ar25",
+  "bp35",
+  "cd82",
+  "dc22",
+  "ft09",
+  "g50t",
+  "ka59",
+  "lf52",
+  "ls20",
+  "re86",
+  "s5i5",
+  "sc25",
+  "sk48",
+  "su15",
+  "tr87"
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "summary": {
+  "hybrid": {
+   "score": 0.5444548269679221,
+   "seeds": 10,
+   "levels_per_run": 3.7,
+   "games_with_a_level": {
+    "ar25": 4,
+    "cd82": 1,
+    "ft09": 2,
+    "ka59": 10,
+    "lf52": 10,
+    "ls20": 10
+   },
+   "seconds": 435
+  }
+ },
+ "runs": [
+  {
+   "game_id": "ar25-0c556536",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    50,
+    75,
+    37,
+    89,
+    159,
+    233,
+    73
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 7.56,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "ar25-0c556536",
+   "levels": 8,
+   "levels_completed": 1,
+   "level_actions": [
+    126,
+    250,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    50,
+    75,
+    37,
+    89,
+    159,
+    233,
+    73
+   ],
+   "level_scores": [
+    0.06449987402368354,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.17916631673245428,
+   "actions": 376,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 16.88,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "ar25-0c556536",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    50,
+    75,
+    37,
+    89,
+    159,
+    233,
+    73
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.56,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "ar25-0c556536",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    50,
+    75,
+    37,
+    89,
+    159,
+    233,
+    73
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 7.92,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "ar25-0c556536",
+   "levels": 8,
+   "levels_completed": 1,
+   "level_actions": [
+    106,
+    250,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    50,
+    75,
+    37,
+    89,
+    159,
+    233,
+    73
+   ],
+   "level_scores": [
+    0.09113563545745816,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.25315454293738376,
+   "actions": 356,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 14.72,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "ar25-0c556536",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    50,
+    75,
+    37,
+    89,
+    159,
+    233,
+    73
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 5.9,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "ar25-0c556536",
+   "levels": 8,
+   "levels_completed": 1,
+   "level_actions": [
+    114,
+    250,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    50,
+    75,
+    37,
+    89,
+    159,
+    233,
+    73
+   ],
+   "level_scores": [
+    0.07879347491535857,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.2188707636537738,
+   "actions": 364,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 14.05,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "ar25-0c556536",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    50,
+    75,
+    37,
+    89,
+    159,
+    233,
+    73
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 5.84,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "ar25-0c556536",
+   "levels": 8,
+   "levels_completed": 1,
+   "level_actions": [
+    108,
+    250,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    50,
+    75,
+    37,
+    89,
+    159,
+    233,
+    73
+   ],
+   "level_scores": [
+    0.0877914951989026,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.24386526444139608,
+   "actions": 358,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 13.69,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "ar25-0c556536",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    50,
+    75,
+    37,
+    89,
+    159,
+    233,
+    73
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 5.69,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "bp35-0a0ad940",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    105,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    21,
+    48,
+    44,
+    38,
+    33,
+    87,
+    86,
+    131,
+    163
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 105,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 5.89,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "bp35-0a0ad940",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    105,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    21,
+    48,
+    44,
+    38,
+    33,
+    87,
+    86,
+    131,
+    163
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 105,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 5.08,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "bp35-0a0ad940",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    105,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    21,
+    48,
+    44,
+    38,
+    33,
+    87,
+    86,
+    131,
+    163
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 105,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.79,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "bp35-0a0ad940",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    105,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    21,
+    48,
+    44,
+    38,
+    33,
+    87,
+    86,
+    131,
+    163
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 105,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 5.4,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "bp35-0a0ad940",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    105,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    21,
+    48,
+    44,
+    38,
+    33,
+    87,
+    86,
+    131,
+    163
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 105,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.13,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "bp35-0a0ad940",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    105,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    21,
+    48,
+    44,
+    38,
+    33,
+    87,
+    86,
+    131,
+    163
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 105,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 5.89,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "bp35-0a0ad940",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    105,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    21,
+    48,
+    44,
+    38,
+    33,
+    87,
+    86,
+    131,
+    163
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 105,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.88,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "bp35-0a0ad940",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    105,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    21,
+    48,
+    44,
+    38,
+    33,
+    87,
+    86,
+    131,
+    163
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 105,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.55,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "bp35-0a0ad940",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    105,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    21,
+    48,
+    44,
+    38,
+    33,
+    87,
+    86,
+    131,
+    163
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 105,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.29,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "bp35-0a0ad940",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    105,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    21,
+    48,
+    44,
+    38,
+    33,
+    87,
+    86,
+    131,
+    163
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 105,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.6,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "cd82-fb555c5d",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    268,
+    40,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    55,
+    8,
+    41,
+    21,
+    23,
+    23
+   ],
+   "level_scores": [
+    0.042116841167297844,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.20055638651094213,
+   "actions": 308,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 12.0,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "cd82-fb555c5d",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    275,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    55,
+    8,
+    41,
+    21,
+    23,
+    23
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 275,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 9.94,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "cd82-fb555c5d",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    275,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    55,
+    8,
+    41,
+    21,
+    23,
+    23
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 275,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 10.41,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "cd82-fb555c5d",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    275,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    55,
+    8,
+    41,
+    21,
+    23,
+    23
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 275,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 11.33,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "cd82-fb555c5d",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    275,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    55,
+    8,
+    41,
+    21,
+    23,
+    23
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 275,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 10.66,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "cd82-fb555c5d",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    275,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    55,
+    8,
+    41,
+    21,
+    23,
+    23
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 275,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 11.04,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "cd82-fb555c5d",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    275,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    55,
+    8,
+    41,
+    21,
+    23,
+    23
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 275,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 11.09,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "cd82-fb555c5d",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    275,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    55,
+    8,
+    41,
+    21,
+    23,
+    23
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 275,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 10.78,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "cd82-fb555c5d",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    275,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    55,
+    8,
+    41,
+    21,
+    23,
+    23
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 275,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 10.77,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "cd82-fb555c5d",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    275,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    55,
+    8,
+    41,
+    21,
+    23,
+    23
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 275,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 10.58,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "dc22-fdcac232",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    295,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    59,
+    102,
+    67,
+    98,
+    324,
+    578
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 295,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 14.37,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "dc22-fdcac232",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    295,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    59,
+    102,
+    67,
+    98,
+    324,
+    578
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 295,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 15.09,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "dc22-fdcac232",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    295,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    59,
+    102,
+    67,
+    98,
+    324,
+    578
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 295,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 14.39,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "dc22-fdcac232",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    295,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    59,
+    102,
+    67,
+    98,
+    324,
+    578
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 295,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 15.22,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "dc22-fdcac232",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    295,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    59,
+    102,
+    67,
+    98,
+    324,
+    578
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 295,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 15.37,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "dc22-fdcac232",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    295,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    59,
+    102,
+    67,
+    98,
+    324,
+    578
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 295,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 14.49,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "dc22-fdcac232",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    295,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    59,
+    102,
+    67,
+    98,
+    324,
+    578
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 295,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 15.13,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "dc22-fdcac232",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    295,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    59,
+    102,
+    67,
+    98,
+    324,
+    578
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 295,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 14.5,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "dc22-fdcac232",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    295,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    59,
+    102,
+    67,
+    98,
+    324,
+    578
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 295,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 15.44,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "dc22-fdcac232",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    295,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    59,
+    102,
+    67,
+    98,
+    324,
+    578
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 295,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 13.8,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "ft09-0d8bbf25",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    215,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    43,
+    12,
+    23,
+    28,
+    65,
+    37
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 215,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.36,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "ft09-0d8bbf25",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    215,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    43,
+    12,
+    23,
+    28,
+    65,
+    37
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 215,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.76,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "ft09-0d8bbf25",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    120,
+    60,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    43,
+    12,
+    23,
+    28,
+    65,
+    37
+   ],
+   "level_scores": [
+    0.12840277777777778,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.611441798941799,
+   "actions": 180,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 5.64,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "ft09-0d8bbf25",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    215,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    43,
+    12,
+    23,
+    28,
+    65,
+    37
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 215,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.49,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "ft09-0d8bbf25",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    215,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    43,
+    12,
+    23,
+    28,
+    65,
+    37
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 215,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.89,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "ft09-0d8bbf25",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    215,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    43,
+    12,
+    23,
+    28,
+    65,
+    37
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 215,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.88,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "ft09-0d8bbf25",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    155,
+    60,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    43,
+    12,
+    23,
+    28,
+    65,
+    37
+   ],
+   "level_scores": [
+    0.0769614984391259,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.36648332590059957,
+   "actions": 215,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 6.2,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "ft09-0d8bbf25",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    215,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    43,
+    12,
+    23,
+    28,
+    65,
+    37
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 215,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.64,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "ft09-0d8bbf25",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    215,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    43,
+    12,
+    23,
+    28,
+    65,
+    37
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 215,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.27,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "ft09-0d8bbf25",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    215,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    43,
+    12,
+    23,
+    28,
+    65,
+    37
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 215,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.53,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "g50t-5849a774",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    390,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    78,
+    175,
+    179,
+    230,
+    96,
+    54,
+    67
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 390,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 15.57,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "g50t-5849a774",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    390,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    78,
+    175,
+    179,
+    230,
+    96,
+    54,
+    67
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 390,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 14.13,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "g50t-5849a774",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    390,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    78,
+    175,
+    179,
+    230,
+    96,
+    54,
+    67
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 390,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 16.24,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "g50t-5849a774",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    390,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    78,
+    175,
+    179,
+    230,
+    96,
+    54,
+    67
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 390,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 15.07,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "g50t-5849a774",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    390,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    78,
+    175,
+    179,
+    230,
+    96,
+    54,
+    67
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 390,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 15.03,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "g50t-5849a774",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    390,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    78,
+    175,
+    179,
+    230,
+    96,
+    54,
+    67
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 390,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 15.48,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "g50t-5849a774",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    390,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    78,
+    175,
+    179,
+    230,
+    96,
+    54,
+    67
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 390,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 14.76,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "g50t-5849a774",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    390,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    78,
+    175,
+    179,
+    230,
+    96,
+    54,
+    67
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 390,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 14.31,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "g50t-5849a774",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    390,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    78,
+    175,
+    179,
+    230,
+    96,
+    54,
+    67
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 390,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 15.72,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "g50t-5849a774",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    390,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    78,
+    175,
+    179,
+    230,
+    96,
+    54,
+    67
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 390,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 15.72,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "ka59-38d34dbb",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    30,
+    545,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    28,
+    109,
+    51,
+    51,
+    33,
+    132,
+    326
+   ],
+   "level_scores": [
+    0.8711111111111112,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.111111111111111,
+   "actions": 575,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 21.68,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "ka59-38d34dbb",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    29,
+    545,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    28,
+    109,
+    51,
+    51,
+    33,
+    132,
+    326
+   ],
+   "level_scores": [
+    0.9322235434007136,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.3293697978596914,
+   "actions": 574,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 23.03,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "ka59-38d34dbb",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    30,
+    545,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    28,
+    109,
+    51,
+    51,
+    33,
+    132,
+    326
+   ],
+   "level_scores": [
+    0.8711111111111112,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.111111111111111,
+   "actions": 575,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 21.72,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "ka59-38d34dbb",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    30,
+    545,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    28,
+    109,
+    51,
+    51,
+    33,
+    132,
+    326
+   ],
+   "level_scores": [
+    0.8711111111111112,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.111111111111111,
+   "actions": 575,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 22.66,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "ka59-38d34dbb",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    38,
+    545,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    28,
+    109,
+    51,
+    51,
+    33,
+    132,
+    326
+   ],
+   "level_scores": [
+    0.5429362880886426,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 1.9390581717451523,
+   "actions": 583,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 22.04,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "ka59-38d34dbb",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    29,
+    545,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    28,
+    109,
+    51,
+    51,
+    33,
+    132,
+    326
+   ],
+   "level_scores": [
+    0.9322235434007136,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.3293697978596914,
+   "actions": 574,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 22.33,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "ka59-38d34dbb",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    30,
+    545,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    28,
+    109,
+    51,
+    51,
+    33,
+    132,
+    326
+   ],
+   "level_scores": [
+    0.8711111111111112,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.111111111111111,
+   "actions": 575,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 21.43,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "ka59-38d34dbb",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    32,
+    545,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    28,
+    109,
+    51,
+    51,
+    33,
+    132,
+    326
+   ],
+   "level_scores": [
+    0.765625,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 2.734375,
+   "actions": 577,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 21.18,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "ka59-38d34dbb",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    29,
+    545,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    28,
+    109,
+    51,
+    51,
+    33,
+    132,
+    326
+   ],
+   "level_scores": [
+    0.9322235434007136,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.3293697978596914,
+   "actions": 574,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 21.01,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "ka59-38d34dbb",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    30,
+    545,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    28,
+    109,
+    51,
+    51,
+    33,
+    132,
+    326
+   ],
+   "level_scores": [
+    0.8711111111111112,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.111111111111111,
+   "actions": 575,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 20.77,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "lf52-271a04aa",
+   "levels": 10,
+   "levels_completed": 1,
+   "level_actions": [
+    89,
+    405,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    81,
+    60,
+    71,
+    205,
+    148,
+    244,
+    109,
+    164,
+    225
+   ],
+   "level_scores": [
+    0.12927660648907965,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.23504837543469026,
+   "actions": 494,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 22.13,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "lf52-271a04aa",
+   "levels": 10,
+   "levels_completed": 1,
+   "level_actions": [
+    23,
+    405,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    81,
+    60,
+    71,
+    205,
+    148,
+    244,
+    109,
+    164,
+    225
+   ],
+   "level_scores": [
+    1.15,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 1.8181818181818181,
+   "actions": 428,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 19.17,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "lf52-271a04aa",
+   "levels": 10,
+   "levels_completed": 1,
+   "level_actions": [
+    17,
+    405,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    81,
+    60,
+    71,
+    205,
+    148,
+    244,
+    109,
+    164,
+    225
+   ],
+   "level_scores": [
+    1.15,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 1.8181818181818181,
+   "actions": 422,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 19.05,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "lf52-271a04aa",
+   "levels": 10,
+   "levels_completed": 1,
+   "level_actions": [
+    31,
+    405,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    81,
+    60,
+    71,
+    205,
+    148,
+    244,
+    109,
+    164,
+    225
+   ],
+   "level_scores": [
+    1.0655567117585847,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 1.8181818181818181,
+   "actions": 436,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 19.68,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "lf52-271a04aa",
+   "levels": 10,
+   "levels_completed": 1,
+   "level_actions": [
+    33,
+    405,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    81,
+    60,
+    71,
+    205,
+    148,
+    244,
+    109,
+    164,
+    225
+   ],
+   "level_scores": [
+    0.9403122130394859,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 1.7096585691627018,
+   "actions": 438,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 20.89,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "lf52-271a04aa",
+   "levels": 10,
+   "levels_completed": 1,
+   "level_actions": [
+    44,
+    405,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    81,
+    60,
+    71,
+    205,
+    148,
+    244,
+    109,
+    164,
+    225
+   ],
+   "level_scores": [
+    0.5289256198347108,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.9616829451540196,
+   "actions": 449,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 21.38,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "lf52-271a04aa",
+   "levels": 10,
+   "levels_completed": 1,
+   "level_actions": [
+    31,
+    405,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    81,
+    60,
+    71,
+    205,
+    148,
+    244,
+    109,
+    164,
+    225
+   ],
+   "level_scores": [
+    1.0655567117585847,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 1.8181818181818181,
+   "actions": 436,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 19.91,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "lf52-271a04aa",
+   "levels": 10,
+   "levels_completed": 1,
+   "level_actions": [
+    78,
+    405,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    81,
+    60,
+    71,
+    205,
+    148,
+    244,
+    109,
+    164,
+    225
+   ],
+   "level_scores": [
+    0.16831032215647598,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.30601876755722907,
+   "actions": 483,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 21.63,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "lf52-271a04aa",
+   "levels": 10,
+   "levels_completed": 1,
+   "level_actions": [
+    21,
+    405,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    81,
+    60,
+    71,
+    205,
+    148,
+    244,
+    109,
+    164,
+    225
+   ],
+   "level_scores": [
+    1.15,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 1.8181818181818181,
+   "actions": 426,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 21.19,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "lf52-271a04aa",
+   "levels": 10,
+   "levels_completed": 1,
+   "level_actions": [
+    37,
+    405,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    81,
+    60,
+    71,
+    205,
+    148,
+    244,
+    109,
+    164,
+    225
+   ],
+   "level_scores": [
+    0.7479912344777211,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 1.3599840626867656,
+   "actions": 442,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 20.34,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "ls20-9607627b",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    22,
+    615,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    123,
+    73,
+    84,
+    96,
+    192,
+    186
+   ],
+   "level_scores": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.571428571428571,
+   "actions": 637,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 24.11,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "ls20-9607627b",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    22,
+    615,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    123,
+    73,
+    84,
+    96,
+    192,
+    186
+   ],
+   "level_scores": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.571428571428571,
+   "actions": 637,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 25.18,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "ls20-9607627b",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    22,
+    615,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    123,
+    73,
+    84,
+    96,
+    192,
+    186
+   ],
+   "level_scores": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.571428571428571,
+   "actions": 637,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 24.35,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "ls20-9607627b",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    22,
+    615,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    123,
+    73,
+    84,
+    96,
+    192,
+    186
+   ],
+   "level_scores": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.571428571428571,
+   "actions": 637,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 23.56,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "ls20-9607627b",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    22,
+    615,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    123,
+    73,
+    84,
+    96,
+    192,
+    186
+   ],
+   "level_scores": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.571428571428571,
+   "actions": 637,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 23.87,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "ls20-9607627b",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    22,
+    615,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    123,
+    73,
+    84,
+    96,
+    192,
+    186
+   ],
+   "level_scores": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.571428571428571,
+   "actions": 637,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 22.89,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "ls20-9607627b",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    22,
+    615,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    123,
+    73,
+    84,
+    96,
+    192,
+    186
+   ],
+   "level_scores": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.571428571428571,
+   "actions": 637,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 23.62,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "ls20-9607627b",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    22,
+    615,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    123,
+    73,
+    84,
+    96,
+    192,
+    186
+   ],
+   "level_scores": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.571428571428571,
+   "actions": 637,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 23.67,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "ls20-9607627b",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    22,
+    615,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    123,
+    73,
+    84,
+    96,
+    192,
+    186
+   ],
+   "level_scores": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.571428571428571,
+   "actions": 637,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 23.43,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "ls20-9607627b",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    22,
+    615,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    123,
+    73,
+    84,
+    96,
+    192,
+    186
+   ],
+   "level_scores": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 3.571428571428571,
+   "actions": 637,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 22.87,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "re86-8af5384d",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    130,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    26,
+    42,
+    86,
+    108,
+    189,
+    139,
+    424,
+    241
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 130,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.58,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "re86-8af5384d",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    130,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    26,
+    42,
+    86,
+    108,
+    189,
+    139,
+    424,
+    241
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 130,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.78,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "re86-8af5384d",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    130,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    26,
+    42,
+    86,
+    108,
+    189,
+    139,
+    424,
+    241
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 130,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.55,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "re86-8af5384d",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    130,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    26,
+    42,
+    86,
+    108,
+    189,
+    139,
+    424,
+    241
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 130,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.4,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "re86-8af5384d",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    130,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    26,
+    42,
+    86,
+    108,
+    189,
+    139,
+    424,
+    241
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 130,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.31,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "re86-8af5384d",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    130,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    26,
+    42,
+    86,
+    108,
+    189,
+    139,
+    424,
+    241
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 130,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.08,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "re86-8af5384d",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    130,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    26,
+    42,
+    86,
+    108,
+    189,
+    139,
+    424,
+    241
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 130,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.79,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "re86-8af5384d",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    130,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    26,
+    42,
+    86,
+    108,
+    189,
+    139,
+    424,
+    241
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 130,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.57,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "re86-8af5384d",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    130,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    26,
+    42,
+    86,
+    108,
+    189,
+    139,
+    424,
+    241
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 130,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.51,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "re86-8af5384d",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    130,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    26,
+    42,
+    86,
+    108,
+    189,
+    139,
+    424,
+    241
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 130,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.26,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "s5i5-18d95033",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    20,
+    89,
+    106,
+    54,
+    162,
+    38,
+    86,
+    83
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 100,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 2.75,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "s5i5-18d95033",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    20,
+    89,
+    106,
+    54,
+    162,
+    38,
+    86,
+    83
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 100,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 3.12,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "s5i5-18d95033",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    20,
+    89,
+    106,
+    54,
+    162,
+    38,
+    86,
+    83
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 100,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 3.21,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "s5i5-18d95033",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    20,
+    89,
+    106,
+    54,
+    162,
+    38,
+    86,
+    83
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 100,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 2.81,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "s5i5-18d95033",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    20,
+    89,
+    106,
+    54,
+    162,
+    38,
+    86,
+    83
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 100,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 2.92,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "s5i5-18d95033",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    20,
+    89,
+    106,
+    54,
+    162,
+    38,
+    86,
+    83
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 100,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 2.99,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "s5i5-18d95033",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    20,
+    89,
+    106,
+    54,
+    162,
+    38,
+    86,
+    83
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 100,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 3.13,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "s5i5-18d95033",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    20,
+    89,
+    106,
+    54,
+    162,
+    38,
+    86,
+    83
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 100,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 2.98,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "s5i5-18d95033",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    20,
+    89,
+    106,
+    54,
+    162,
+    38,
+    86,
+    83
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 100,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 3.18,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "s5i5-18d95033",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    20,
+    89,
+    106,
+    54,
+    162,
+    38,
+    86,
+    83
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 100,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 2.7,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "sc25-635fd71a",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    180,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    36,
+    6,
+    32,
+    83,
+    143,
+    50
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 180,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 4.94,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "sc25-635fd71a",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    180,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    36,
+    6,
+    32,
+    83,
+    143,
+    50
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 180,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.08,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "sc25-635fd71a",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    180,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    36,
+    6,
+    32,
+    83,
+    143,
+    50
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 180,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.06,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "sc25-635fd71a",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    180,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    36,
+    6,
+    32,
+    83,
+    143,
+    50
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 180,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 5.86,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "sc25-635fd71a",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    180,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    36,
+    6,
+    32,
+    83,
+    143,
+    50
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 180,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.04,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "sc25-635fd71a",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    180,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    36,
+    6,
+    32,
+    83,
+    143,
+    50
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 180,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.34,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "sc25-635fd71a",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    180,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    36,
+    6,
+    32,
+    83,
+    143,
+    50
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 180,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.49,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "sc25-635fd71a",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    180,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    36,
+    6,
+    32,
+    83,
+    143,
+    50
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 180,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.5,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "sc25-635fd71a",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    180,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    36,
+    6,
+    32,
+    83,
+    143,
+    50
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 180,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 5.75,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "sc25-635fd71a",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    180,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    36,
+    6,
+    32,
+    83,
+    143,
+    50
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 180,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 6.94,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "sk48-d8078629",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    305,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    61,
+    177,
+    101,
+    103,
+    230,
+    181,
+    125,
+    92
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 305,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 13.65,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "sk48-d8078629",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    305,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    61,
+    177,
+    101,
+    103,
+    230,
+    181,
+    125,
+    92
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 305,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 13.79,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "sk48-d8078629",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    305,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    61,
+    177,
+    101,
+    103,
+    230,
+    181,
+    125,
+    92
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 305,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 13.39,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "sk48-d8078629",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    305,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    61,
+    177,
+    101,
+    103,
+    230,
+    181,
+    125,
+    92
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 305,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 14.21,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "sk48-d8078629",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    305,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    61,
+    177,
+    101,
+    103,
+    230,
+    181,
+    125,
+    92
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 305,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 13.6,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "sk48-d8078629",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    305,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    61,
+    177,
+    101,
+    103,
+    230,
+    181,
+    125,
+    92
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 305,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 13.85,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "sk48-d8078629",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    305,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    61,
+    177,
+    101,
+    103,
+    230,
+    181,
+    125,
+    92
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 305,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 14.44,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "sk48-d8078629",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    305,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    61,
+    177,
+    101,
+    103,
+    230,
+    181,
+    125,
+    92
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 305,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 13.98,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "sk48-d8078629",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    305,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    61,
+    177,
+    101,
+    103,
+    230,
+    181,
+    125,
+    92
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 305,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 13.01,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "sk48-d8078629",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    305,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    61,
+    177,
+    101,
+    103,
+    230,
+    181,
+    125,
+    92
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 305,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 13.67,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "su15-1944f8ab",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    110,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    42,
+    26,
+    115,
+    36,
+    31,
+    8,
+    40,
+    41
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 110,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 3.11,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "su15-1944f8ab",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    110,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    42,
+    26,
+    115,
+    36,
+    31,
+    8,
+    40,
+    41
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 110,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 3.31,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "su15-1944f8ab",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    110,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    42,
+    26,
+    115,
+    36,
+    31,
+    8,
+    40,
+    41
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 110,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 3.36,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "su15-1944f8ab",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    110,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    42,
+    26,
+    115,
+    36,
+    31,
+    8,
+    40,
+    41
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 110,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 3.11,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "su15-1944f8ab",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    110,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    42,
+    26,
+    115,
+    36,
+    31,
+    8,
+    40,
+    41
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 110,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 3.25,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "su15-1944f8ab",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    110,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    42,
+    26,
+    115,
+    36,
+    31,
+    8,
+    40,
+    41
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 110,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 2.91,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "su15-1944f8ab",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    110,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    42,
+    26,
+    115,
+    36,
+    31,
+    8,
+    40,
+    41
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 110,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 3.11,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "su15-1944f8ab",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    110,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    42,
+    26,
+    115,
+    36,
+    31,
+    8,
+    40,
+    41
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 110,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 3.07,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "su15-1944f8ab",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    110,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    42,
+    26,
+    115,
+    36,
+    31,
+    8,
+    40,
+    41
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 110,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 3.08,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "su15-1944f8ab",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    110,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    42,
+    26,
+    115,
+    36,
+    31,
+    8,
+    40,
+    41
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 110,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 2.88,
+   "agent": "hybrid",
+   "seed": 9
+  },
+  {
+   "game_id": "tr87-cd924810",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    270,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    54,
+    58,
+    40,
+    45,
+    71,
+    146
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 270,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 12.1,
+   "agent": "hybrid",
+   "seed": 0
+  },
+  {
+   "game_id": "tr87-cd924810",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    270,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    54,
+    58,
+    40,
+    45,
+    71,
+    146
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 270,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 11.63,
+   "agent": "hybrid",
+   "seed": 1
+  },
+  {
+   "game_id": "tr87-cd924810",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    270,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    54,
+    58,
+    40,
+    45,
+    71,
+    146
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 270,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 10.87,
+   "agent": "hybrid",
+   "seed": 2
+  },
+  {
+   "game_id": "tr87-cd924810",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    270,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    54,
+    58,
+    40,
+    45,
+    71,
+    146
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 270,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 11.08,
+   "agent": "hybrid",
+   "seed": 3
+  },
+  {
+   "game_id": "tr87-cd924810",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    270,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    54,
+    58,
+    40,
+    45,
+    71,
+    146
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 270,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 11.62,
+   "agent": "hybrid",
+   "seed": 4
+  },
+  {
+   "game_id": "tr87-cd924810",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    270,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    54,
+    58,
+    40,
+    45,
+    71,
+    146
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 270,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 12.05,
+   "agent": "hybrid",
+   "seed": 5
+  },
+  {
+   "game_id": "tr87-cd924810",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    270,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    54,
+    58,
+    40,
+    45,
+    71,
+    146
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 270,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 12.15,
+   "agent": "hybrid",
+   "seed": 6
+  },
+  {
+   "game_id": "tr87-cd924810",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    270,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    54,
+    58,
+    40,
+    45,
+    71,
+    146
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 270,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 11.5,
+   "agent": "hybrid",
+   "seed": 7
+  },
+  {
+   "game_id": "tr87-cd924810",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    270,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    54,
+    58,
+    40,
+    45,
+    71,
+    146
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 270,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 11.22,
+   "agent": "hybrid",
+   "seed": 8
+  },
+  {
+   "game_id": "tr87-cd924810",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    270,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    54,
+    58,
+    40,
+    45,
+    71,
+    146
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 270,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 11.51,
+   "agent": "hybrid",
+   "seed": 9
+  }
+ ]
+}

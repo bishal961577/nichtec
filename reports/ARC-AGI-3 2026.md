@@ -151,3 +151,56 @@ network, trained on the CPU while it plays, that predicts which actions and whic
 how. The agent then prefers actions its model expects to matter, the way the strongest early ARC-AGI-3 agents did
 (the ARC-AGI-3 paper describes action-effect prediction and graph exploration). This is learning by doing in the
 literal sense: the agent's own experience becomes its knowledge of the game, carried into the next level.
+
+## Week 4 result: an agent that learns while it plays (`arc3/effect.py`, `results/arc3/week4/`)
+
+**New this week:** a small network, trained on the CPU after every few moves from the agent's own experience, predicts
+which actions and which click points will change the game (meters excluded). The agent acts on those predictions and
+prefers the new; the network carries from level to level. All scores use 10 seeds from now on.
+
+**Dev (15 games, 10 seeds):**
+
+| Agent | Score | Levels per run | Games with a level |
+|---|---|---|---|
+| random-obj | 0.052% | 0.3 | cd82 |
+| learner (week 3) | 0.531% | 3.0 | ka59, lf52, ls20 (10 of 10 each) |
+| effect model alone | 0.036% | 0.9 | bp35, cd82, ft09, lf52 (a few seeds each) |
+| hybrid: effect model takes over every exploring move | 0.430% | 2.6 | adds ar25, dc22, ft09; loses ka59 and lf52 seeds |
+| hybrid: learner for the first 100 moves of a level, then the effect model | 0.544% | 3.7 | ka59, lf52, ls20 (10/10), ar25 4, ft09 2, cd82 1 |
+| **hybrid, final: as above, switching after 40 moves when no piece is found** | **0.550%** | 3.6 | ka59, ls20 10/10, lf52 8, ar25 4, ft09 2, cd82 1, s5i5 1 |
+
+- **On its own the effect model is weak:** learning a game from nothing costs too many moves under the 5x budget. But
+  it completes levels the hand-written rules never do (ar25 level 1 on 4 of 10 seeds; ft09, cd82, s5i5, bp35).
+- **The hybrid was chosen on dev, before the held-out run:** the final variant had the best dev score.
+
+**Held-out (10 games, 10 seeds), run once:**
+
+| Agent | Score | Levels per run | Games with a level (levels over 10 seeds) |
+|---|---|---|---|
+| random-obj | 0.455% | 1.8 | r11l 10, sp80 5, vc33 2, m0r0 1 |
+| **learner, week 2 (re-measured)** | **0.697%** | 2.2 | r11l 9, vc33 8, lp85 5 |
+| learner, week 3 | 0.381% | 0.8 | r11l 8 |
+| hybrid, week 4 | 0.438% | 2.0 | r11l 10, m0r0 7, lp85 3 |
+
+**What this shows, plainly:**
+- **Week 3's held-out drop was real, not luck.** With 10 seeds, week 3's changes reliably lost vc33 (8 of 10 to 0) and
+  lp85 (5 of 10 to 0). On the dev games the same changes had helped (lf52). That is overfitting to the games I study.
+- **Week 4's hybrid is built on week 3's learner and inherits the loss.** It gains m0r0 (7 of 10, a game nothing had
+  solved) through the learned model, but scores below week 2's learner and below clicking on objects at random.
+- **Only week 2's learner clearly beats random clicking on unseen games** (0.697% against 0.455%).
+- **The held-out set is no longer clean.** I now know that week 2's learner is better there, and any choice made from
+  that knowledge is tuned to it. Re-measuring the week 2 learner was a measurement, not a change, but from here on the
+  only uncontaminated test is the official hidden set, through the ARC Prize 2026 Kaggle competition (free daily
+  submissions, which need the owner's Kaggle account).
+
+**Most likely cause of the week 3 damage (a guess from the dev code, not checked on held-out games):** week 3 made the
+agent click objects it has not clicked yet before re-clicking ones that worked. Puzzles that need the same working
+object clicked several times (a dial, a rotation) lose exactly that.
+
+## Next: week 5
+
+1. Rebuild the hybrid on week 2's learner, with week 3's general parts (meters, respawns, change spots) checked one at
+   a time on dev and kept only if they do not change the dev games the week 2 learner already solves.
+2. Restore "clicks that worked come first", with not-yet-clicked objects only as the tie-break.
+3. Judge it on the official hidden games through Kaggle, which the owner would need to set up (free); the public
+   held-out set is used only as a sanity check from now on.
