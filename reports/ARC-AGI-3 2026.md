@@ -252,6 +252,16 @@ scores of:
 | Claude Opus 5 | 2026-07-24 | 30.2% |
 | Claude Haiku 5.5 | 2026-10-07 | 0.5% |
 
+- **Which harness these are.** The leaderboard reports two harness conditions. The figures above are the **Standard**
+  harness, which ARC Prize describes as a minimal, provider-neutral interface that lets the model carry forward notes
+  it chooses to keep. The **Provider Adapter** harness uses the provider's own context management (keeping reasoning
+  state between requests, compacting long conversations) and scores higher still: GPT-6.2 Astra 100.0%, Claude Fable
+  5.2 97.7%, Claude Haiku 5.5 2.8%. So the labs' own harnesses do exist, as the owner pointed out, but the numbers
+  quoted above are the neutral ones. Two cautions: Epoch AI's review notes that the harness, prompt and leaderboard
+  entries are not versioned, which limits reproducibility; and these runs cost about $4K-$30K per model.
+- The same model scores very differently by how its memory and context are handled (one report: 62.7% under the
+  Standard harness against 98.6% under the provider's adapter). How an agent keeps and reuses what it has learned is
+  worth tens of points, which is the question this project started from.
 - The ARC Prize 2026 Kaggle competition (offline, limited compute, the setting closest to this project's) had a top
   score of 7.51% (team CSTL) in early September (ARC Prize's announcement, reposted). The competition has closed;
   results are announced on 4 December 2026, so no submission is possible until the next one.
