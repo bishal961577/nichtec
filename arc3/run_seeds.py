@@ -12,6 +12,7 @@ from multiprocessing import Pool
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harness as H  # noqa: E402
 
+FLAGS = ("meters", "alternate", "use_spots", "step_on_small", "respawn", "use_ghost", "novel_clicks_first")
 SETS = {"dev": "ar25 bp35 cd82 dc22 ft09 g50t ka59 lf52 ls20 re86 s5i5 sc25 sk48 su15 tr87".split(),
         "heldout": "cn04 lp85 m0r0 r11l sb26 sp80 tn36 tu93 vc33 wa30".split()}
 
@@ -27,6 +28,15 @@ def agent(name):
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
         return mod.Learner()
+    if name.startswith("learner+") or name == "learner-none":     # week 5: switches on the learner, e.g. learner+meters
+        a = Learner()
+        for flag in FLAGS:
+            setattr(a, flag, False)
+        for flag in name.split("+")[1:]:
+            assert flag in FLAGS, flag
+            setattr(a, flag, True)
+        a.label = name                  # the random stream stays the learner's own, as in week 2
+        return a
     return dict(AGENTS, learner=Learner, effect=Effect, hybrid=Hybrid)[name]()
 
 

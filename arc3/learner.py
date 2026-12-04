@@ -23,6 +23,14 @@ ARROWS = (1, 2, 3, 4)
 
 class Learner:
     name = "learner"
+    # Week 3's changes, each behind a switch (week 5): all off plays exactly like week 2's learner.
+    meters = False               # ignore meters (energy bars, counters) when judging what a visit changed
+    alternate = False            # once every target is tried, alternate a changer (or change spot) with the goal
+    use_spots = False            # remember the spots where standing changed something elsewhere
+    step_on_small = False        # step onto tiny items (5 cells or fewer) rather than stopping beside them
+    respawn = False              # prefer the mover matching the key's step; a jump that is not a step is a respawn
+    use_ghost = False            # find the player by its last place when it overlaps something
+    novel_clicks_first = False   # objects not yet clicked on this level before ones that worked
     follow_by_place = False      # following the player by its expected place when no clean region matches (off: dev)
 
     def start(self, obs, n_levels, seed):
@@ -124,7 +132,7 @@ class Learner:
             return None
         hits = [o for o in objs if o.sig == self.player_sig]
         if not hits:
-            if frame is not None and self.player_pos is not None and self.fits(frame, self.player_pos) >= 0.5:
+            if self.use_ghost and frame is not None and self.player_pos is not None and self.fits(frame, self.player_pos) >= 0.5:
                 return self.ghost(self.player_pos)
             return None
         if len(hits) == 1 or self.player_pos is None:
@@ -216,7 +224,7 @@ class Learner:
             if spot is not None:
                 if p == spot and p != start:
                     return path_to(p)
-            elif p != start and (on_goal(p) if (not overlay and goal.size <= 5) else touches(p)):
+            elif p != start and (on_goal(p) if (self.step_on_small and not overlay and goal.size <= 5) else touches(p)):
                 return path_to(p)
             if spot is None and p != start and beside is None and touches(p):
                 beside = p
@@ -288,7 +296,7 @@ class Learner:
                 return path[0], None, None
             self.visited.add(k)                      # unreachable for now
         # every target tried once: if a changer and a goal are known, alternate between them
-        if self.spots and self.goal_key is not None and self.goal_tries < 8:
+        if self.alternate and self.spots and self.goal_key is not None and self.goal_tries < 8:
             # stand on a change spot, then try the goal again
             goal = [o for k, o in ranked if k == self.goal_key]
             if self.last_kind != "spot":
@@ -307,7 +315,7 @@ class Learner:
                     self.plan = deque(path[1:])
                     return path[0], None, None
             self.goal_tries += 1
-        if self.changers and self.goal_key is not None and self.goal_tries < 8:
+        if self.alternate and self.changers and self.goal_key is not None and self.goal_tries < 8:
             # a changer and a goal are known: alternate, change something then try the goal again
             want = self.goal_key if self.last_kind == "changer" else self.changers[self.goal_tries % len(self.changers)]
             for k, o in ranked:
@@ -341,8 +349,8 @@ class Learner:
             if (key, pt) in self.clicked:
                 continue
             score = self.click_good[o.color] - 0.5 * self.click_bad[o.color]
-            cands.append((self.clicks_here[(o.color, pt[0] // 4, pt[1] // 4)], -score, o.size, self.rng.random(), pt,
-                          o.color))
+            novelty = self.clicks_here[(o.color, pt[0] // 4, pt[1] // 4)] if self.novel_clicks_first else 0
+            cands.append((novelty, -score, o.size, self.rng.random(), pt, o.color))
         if not cands:
             return CLICK, self.rng.randrange(64), self.rng.randrange(64)
         cands.sort()                                 # things not yet clicked on this level first
@@ -381,10 +389,13 @@ class Learner:
         if a in (5, 7):
             return
         if mv:
-            known = self.step_of.get(a) if a not in self.guessed else None
-            sig, pos, d = max(mv, key=lambda m: (m[0] == self.player_sig, known is not None and m[2] == known,
-                                                 self.player_pos is not None and m[1] == self.player_pos,
-                                                 len(m[0][2])))
+            known = self.step_of.get(a) if a not in self.guessed and self.respawn else None
+            if self.respawn:
+                sig, pos, d = max(mv, key=lambda m: (m[0] == self.player_sig, known is not None and m[2] == known,
+                                                     self.player_pos is not None and m[1] == self.player_pos,
+                                                     len(m[0][2])))
+            else:
+                sig, pos, d = max(mv, key=lambda m: (m[0] == self.player_sig, len(m[0][2])))
             if self.player_sig is None:
                 self.player_sig = sig
             if sig != self.player_sig:
@@ -411,12 +422,12 @@ class Learner:
                 box = np.zeros_like(diff)
                 rr0, cc0 = min(r, r + d[0]) - 2, min(c, c + d[1]) - 2
                 box[max(0, rr0):r + max(0, d[0]) + h + 2, max(0, cc0):c + max(0, d[1]) + w + 2] = True
-                far = self.shape_change(diff & ~box)
+                far = self.shape_change(diff & ~box) if self.meters else int((diff & ~box).sum()) > 6
                 if far and self.target[0] not in self.changers:
                     self.changers.append(self.target[0])
             box = np.zeros_like(diff)
             box[max(0, min(r, r + d[0]) - 2):max(r, r + d[0]) + h + 2, max(0, min(c, c + d[1]) - 2):max(c, c + d[1]) + w + 2] = True
-            if self.shape_change(diff & ~box):       # standing here changed something elsewhere: a change spot
+            if self.use_spots and (self.shape_change(diff & ~box) if self.meters else int((diff & ~box).sum()) > 6):
                 spot = (r + d[0], c + d[1])
                 if spot not in self.spots:
                     self.spots.append(spot)
