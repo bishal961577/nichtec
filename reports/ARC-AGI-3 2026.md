@@ -39,6 +39,18 @@ Three baseline agents, three seeds each:
   the goal, and test the guess. That is the gap to close.
 - **The levels that were completed are mostly level 1** of r11l, sp80, cd82, vc33 and lp85, and never efficiently.
 
+## Week 2 split, fixed before looking at any game screen
+
+To guard against tuning to the games I study, the 25 public games are split by a hash of their names
+(sha256 of "arc3-split-" + game id; the first 15 in hash order are dev):
+- **dev (15), studied and tuned on:** ar25, bp35, cd82, dc22, ft09, g50t, ka59, lf52, ls20, re86, s5i5, sc25, sk48,
+  su15, tr87.
+- **held-out (10), not looked at and scored only at the end of each week:** cn04, lp85, m0r0, r11l, sb26, sp80, tn36,
+  tu93, vc33, wa30.
+
+The week 1 baselines were run on all 25 before this split; their per-game counts were printed but no screen was looked
+at. The official leaderboard's hidden games remain the real test.
+
 ## Next: week 2, the learn-by-doing agent
 
 1. **Watch what each action does:** which object moves, which colour changes, what stays still; find what the player
