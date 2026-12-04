@@ -31,6 +31,8 @@ class Learner:
     respawn = False              # prefer the mover matching the key's step; a jump that is not a step is a respawn
     use_ghost = False            # find the player by its last place when it overlaps something
     novel_clicks_first = False   # objects not yet clicked on this level before ones that worked
+    novel_tiebreak = True        # (week 5) clicks that worked first; among equals, objects not yet clicked first
+    win_stay = False             # (week 5) if the last click changed things, click the same object again
     follow_by_place = False      # following the player by its expected place when no clean region matches (off: dev)
 
     def start(self, obs, n_levels, seed):
@@ -349,13 +351,18 @@ class Learner:
             if (key, pt) in self.clicked:
                 continue
             score = self.click_good[o.color] - 0.5 * self.click_bad[o.color]
-            novelty = self.clicks_here[(o.color, pt[0] // 4, pt[1] // 4)] if self.novel_clicks_first else 0
-            cands.append((novelty, -score, o.size, self.rng.random(), pt, o.color))
+            n_here = self.clicks_here[(o.color, pt[0] // 4, pt[1] // 4)]
+            novelty = n_here if self.novel_clicks_first else 0
+            tie = n_here if self.novel_tiebreak else 0
+            last = getattr(self, "last_click", None)        # win-stay: the object whose last click changed things
+            stay = 0 if (self.win_stay and last and last[3] and (o.color, pt[0] // 4, pt[1] // 4) == last[:3]) else 1
+            cands.append((stay, novelty, -score, tie, o.size, self.rng.random(), pt, o.color))
         if not cands:
             return CLICK, self.rng.randrange(64), self.rng.randrange(64)
         cands.sort()                                 # things not yet clicked on this level first
         *_, (x, y), col = cands[0]
         self.clicks_here[(col, x // 4, y // 4)] += 1
+        self.last_click = (col, x // 4, y // 4, False)
         self.clicked.add((key, (x, y)))
         self._click_color = col
         return CLICK, x, y
@@ -375,6 +382,8 @@ class Learner:
             col = getattr(self, "_click_color", None)
             if col is not None:
                 (self.click_good if changed > 2 else self.click_bad)[col] += 1
+            if getattr(self, "last_click", None):
+                self.last_click = self.last_click[:3] + (changed > 2,)
             if changed > 2 and self.stuck > 3 and any(a2 in ARROWS for a2 in obs.available):
                 self.reprobe = True          # only when moving had run out of ideas: a click may have switched pieces
             return

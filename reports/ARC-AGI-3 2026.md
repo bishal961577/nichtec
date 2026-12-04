@@ -204,3 +204,59 @@ object clicked several times (a dial, a rotation) lose exactly that.
 2. Restore "clicks that worked come first", with not-yet-clicked objects only as the tie-break.
 3. Judge it on the official hidden games through Kaggle, which the owner would need to set up (free); the public
    held-out set is used only as a sanity check from now on.
+
+## Week 5 result: rebuilt on week 2's learner (`results/arc3/week5/`)
+
+Each of week 3's seven changes was put behind its own switch. With every switch off the learner plays exactly like
+week 2's: 150 of 150 dev runs identical. Then each change was turned on alone (dev, 10 seeds). The rule, fixed before
+the runs: keep a change if the dev score does not fall below week 2's and no game week 2 solves loses 2 or more of its
+10 runs.
+
+| Change on its own | Dev score | Effect |
+|---|---|---|
+| none (= week 2) | 0.451% | ka59 10, ls20 10, lf52 3, su15 1 |
+| meters, alternation, change spots, stepping onto small items, respawn check, ghost | 0.451% each | **identical play in all 150 runs** |
+| objects not yet clicked first (week 3) | 0.531% | lf52 10, su15 0 |
+| **clicks that worked first, not-yet-clicked as the tie-break (new)** | **0.529%** | lf52 5, ft09 3 (new), su15 1 |
+| win-stay, lose-shift on clicks (new) | 0.434% (0.471% with the tie-break) | lf52 lost: dropped |
+
+- **All of week 3's dev gain came from one change** (the click order). The other six changed nothing on the dev games
+  in 10 seeds. I kept them off: they have no measured benefit, and week 3's held-out losses came from somewhere in
+  that set. (The rule as written would have kept them as neutral; leaving them off uses the held-out knowledge.)
+- **Week 5's learner:** week 2 plus the tie-break click order. **Week 5's hybrid:** that learner for the first 100 moves
+  of a level (40 when no piece is found), then the learned effect model of week 4.
+
+| Agent | Dev (10 seeds) | Held-out (10 seeds; tainted, a sanity check only) |
+|---|---|---|
+| random-obj | 0.052% | 0.455% |
+| learner, week 2 | 0.451% | **0.697%** (r11l 9, vc33 8, lp85 5) |
+| **learner, week 5** | **0.529%** | 0.489% (lp85 5, r11l 8) |
+| hybrid, week 4 | 0.550% | 0.438% |
+| **hybrid, week 5** | 0.524% | 0.566% (r11l 10, m0r0 7, lp85 5, tn36 2) |
+
+**Every change to the click order loses vc33 on the held-out games**, which week 2 solves 8 times in 10, while the same
+changes win lf52 on dev. The public games are too few (25) to tell a real improvement from fitting the games I study.
+
+## Calibration I should have done in week 1
+
+When I chose ARC-AGI-3, I wrote that frontier AI scored below 1%. That was the launch figure (March 2026). I did not
+check the live leaderboard. On 4 December 2026 the official leaderboard (arcprize.org/leaderboard) shows ARC-AGI-3
+scores of:
+
+| System | Date | ARC-AGI-3 |
+|---|---|---|
+| Claude Fable 5.2 | 2026-11-09 | 81.2% |
+| GPT-6.2 Astra | 2026-11-17 | 70.3% |
+| Gemini 4 Carbon | 2026-11-10 | 65.1% |
+| GPT-6.1 Sol | 2026-09-29 | 52.7% |
+| Claude Opus 5 | 2026-07-24 | 30.2% |
+| Claude Haiku 5.5 | 2026-10-07 | 0.5% |
+
+- The ARC Prize 2026 Kaggle competition (offline, limited compute, the setting closest to this project's) had a top
+  score of 7.51% (team CSTL) in early September (ARC Prize's announcement, reposted). The competition has closed;
+  results are announced on 4 December 2026, so no submission is possible until the next one.
+- **This project's agents score about 0.5-0.7% on the public games,** in the range of a small frontier model and of
+  clicking objects at random, about ten times below the compute-limited competition's best, and two orders of
+  magnitude below the large frontier models.
+- **The premise of choosing ARC-AGI-3** ("frontier systems fail here, so a small learner could stand out") no longer
+  holds: frontier models went from under 1% to 81% in eight months.
