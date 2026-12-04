@@ -60,3 +60,52 @@ at. The official leaderboard's hidden games remain the real test.
 3. **Carry what it learned to the next level.** A game's mechanics stay the same across levels, and later levels weigh
    more in the score, so learning on level 1 and being quick afterwards is where the score is.
 4. Every change is scored on the 25 public games against these baselines; nothing is kept unless it raises the score.
+
+## Week 2 result: the first learn-by-doing agent (`arc3/learner.py`, `arc3/perceive.py`, `results/arc3/week2/`)
+
+Developed on the 15 dev games only; then scored once on the 10 held-out games. Three seeds each, the same rules as
+week 1.
+
+| Agent | Dev (15 games) | **Held-out (10 games, unseen)** | All 25 |
+|---|---|---|---|
+| random | 0.007% | 0.272% | 0.113% |
+| random-obj | 0.155% | 0.353% | 0.234% |
+| explorer | 0.000% | 0.087% | 0.035% |
+| **learner (week 2)** | **0.469%** | **0.655%** | **0.543%** |
+
+- **On the unseen games the learner scores about 1.9x the best baseline** (0.655% against 0.353%). It completes the
+  same number of levels per run as clicking on objects (2.0 of 72) but in far fewer moves. Ten games and three seeds
+  are few, so the size of the gain is uncertain; its direction held on both sets.
+- **Level 1 at human speed on three dev games:** ls20 in 22 moves (human 22), ka59 in 29-30 (human 28), lf52 in
+  63-72 (human 32). On the held-out games it completes level 1 of lp85, r11l and vc33.
+- **Still under 1%, and no level 2 anywhere.** These are public games; the official leaderboard's hidden games are
+  harder to compare against.
+
+**What the learner does, all of it general (no game-specific rules):**
+1. Tries each action once and watches the screen: the piece that moves is the player, and each key gets a step. Keys
+   it could not test (blocked at the start) get the documented meaning (1 up, 2 down, 3 left, 4 right) with the
+   learned step size, checked when used.
+2. Finds the player's whole body (parts that move with it), tracks it even when identical copies exist, and plans
+   routes with the moves it knows, learning walls from moves that did nothing.
+3. Visits salient objects one by one (rare colours, small things, shapes like the player's: slots, outlines, locks),
+   landing on same-shaped ones, presses "interact" only where it has had an effect, and remembers which kind of object
+   ended a level.
+4. Clicks objects that look like ones whose clicks changed something, never the same one twice on the same screen;
+   when moving has run out of ideas and a click changes things, it re-checks which piece the arrows now control (this
+   is what solved ka59).
+
+**What failed, seen on dev traces:**
+- Level 2s add a mechanism: in ls20 a "changer" must be stepped on until the key matches the lock; in ka59 several
+  pieces must each go into the outline that fits it; in g50t a switch opens a gate. The learner has no way yet to work
+  these out.
+- Puzzles where clicks must make one pattern match another (ft09, sc25) are untouched.
+- Ranking targets by shape similarity alone added nothing measurable this week.
+
+## Next: week 3
+
+1. **Fit pieces into slots:** pair every movable piece with the outline whose hole fits it, select it (click) and move
+   it there, piece by piece (ka59 level 2 and similar).
+2. **Changers:** when reaching the goal does not end the level, find what visiting other objects changes, and repeat
+   the change until the goal accepts (ls20 level 2: make the key match the lock).
+3. **Make it match:** for click puzzles, find a reference pattern on screen and click until the grid matches it.
+4. Carry each game's learned rules into its next level, where the score is.

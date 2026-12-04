@@ -1,0 +1,4820 @@
+{
+ "set": "heldout",
+ "games": [
+  "cn04",
+  "lp85",
+  "m0r0",
+  "r11l",
+  "sb26",
+  "sp80",
+  "tn36",
+  "tu93",
+  "vc33",
+  "wa30"
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "summary": {
+  "random": {
+   "score": 0.2719221537897397,
+   "levels_per_run": 1.3333333333333333,
+   "levels_total": 72.0,
+   "games_with_a_level": [
+    "r11l",
+    "sp80"
+   ],
+   "seconds": 16
+  },
+  "random-obj": {
+   "score": 0.3532511021283487,
+   "levels_per_run": 2.0,
+   "levels_total": 72.0,
+   "games_with_a_level": [
+    "r11l",
+    "sp80",
+    "vc33"
+   ],
+   "seconds": 27
+  },
+  "explorer": {
+   "score": 0.0870417541845211,
+   "levels_per_run": 2.0,
+   "levels_total": 72.0,
+   "games_with_a_level": [
+    "lp85",
+    "r11l",
+    "sp80",
+    "vc33"
+   ],
+   "seconds": 31
+  },
+  "learner": {
+   "score": 0.6550876732694915,
+   "levels_per_run": 2.0,
+   "levels_total": 72.0,
+   "games_with_a_level": [
+    "lp85",
+    "r11l",
+    "vc33"
+   ],
+   "seconds": 35
+  }
+ },
+ "runs": [
+  {
+   "game_id": "cn04-2fe56bfb",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    145,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 145,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.03,
+   "agent": "random",
+   "seed": 0
+  },
+  {
+   "game_id": "cn04-2fe56bfb",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    145,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 145,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.06,
+   "agent": "random",
+   "seed": 1
+  },
+  {
+   "game_id": "cn04-2fe56bfb",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    145,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 145,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.02,
+   "agent": "random",
+   "seed": 2
+  },
+  {
+   "game_id": "lp85-305b61c3",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    85,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 85,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.02,
+   "agent": "random",
+   "seed": 0
+  },
+  {
+   "game_id": "lp85-305b61c3",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    85,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 85,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.02,
+   "agent": "random",
+   "seed": 1
+  },
+  {
+   "game_id": "lp85-305b61c3",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    85,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 85,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.03,
+   "agent": "random",
+   "seed": 2
+  },
+  {
+   "game_id": "m0r0-492f87ba",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    150,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 150,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.05,
+   "agent": "random",
+   "seed": 0
+  },
+  {
+   "game_id": "m0r0-492f87ba",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    150,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 150,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.04,
+   "agent": "random",
+   "seed": 1
+  },
+  {
+   "game_id": "m0r0-492f87ba",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    150,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 150,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.06,
+   "agent": "random",
+   "seed": 2
+  },
+  {
+   "game_id": "r11l-495a7899",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    89,
+    165,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [
+    0.06110339603585405,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.29096855255168597,
+   "actions": 254,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.28,
+   "agent": "random",
+   "seed": 0
+  },
+  {
+   "game_id": "r11l-495a7899",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    11,
+    165,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [
+    1.15,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 4.761904761904762,
+   "actions": 176,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.2,
+   "agent": "random",
+   "seed": 1
+  },
+  {
+   "game_id": "r11l-495a7899",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    110,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 110,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.03,
+   "agent": "random",
+   "seed": 2
+  },
+  {
+   "game_id": "sb26-7fbdac44",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 90,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.12,
+   "agent": "random",
+   "seed": 0
+  },
+  {
+   "game_id": "sb26-7fbdac44",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 90,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.11,
+   "agent": "random",
+   "seed": 1
+  },
+  {
+   "game_id": "sb26-7fbdac44",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 90,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.12,
+   "agent": "random",
+   "seed": 2
+  },
+  {
+   "game_id": "sp80-589a99af",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    108,
+    290,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [
+    0.13040123456790123,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.6209582598471488,
+   "actions": 398,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.28,
+   "agent": "random",
+   "seed": 0
+  },
+  {
+   "game_id": "sp80-589a99af",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    54,
+    290,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [
+    0.5216049382716049,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 2.4838330393885952,
+   "actions": 344,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.25,
+   "agent": "random",
+   "seed": 1
+  },
+  {
+   "game_id": "sp80-589a99af",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    195,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 195,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.15,
+   "agent": "random",
+   "seed": 2
+  },
+  {
+   "game_id": "tn36-ef4dde99",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.05,
+   "agent": "random",
+   "seed": 0
+  },
+  {
+   "game_id": "tn36-ef4dde99",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.05,
+   "agent": "random",
+   "seed": 1
+  },
+  {
+   "game_id": "tn36-ef4dde99",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.04,
+   "agent": "random",
+   "seed": 2
+  },
+  {
+   "game_id": "tu93-0768757b",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 95,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.02,
+   "agent": "random",
+   "seed": 0
+  },
+  {
+   "game_id": "tu93-0768757b",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 95,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.03,
+   "agent": "random",
+   "seed": 1
+  },
+  {
+   "game_id": "tu93-0768757b",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 95,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.03,
+   "agent": "random",
+   "seed": 2
+  },
+  {
+   "game_id": "vc33-5430563c",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    35,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 35,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.02,
+   "agent": "random",
+   "seed": 0
+  },
+  {
+   "game_id": "vc33-5430563c",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    35,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 35,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.01,
+   "agent": "random",
+   "seed": 1
+  },
+  {
+   "game_id": "vc33-5430563c",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    35,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 35,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.01,
+   "agent": "random",
+   "seed": 2
+  },
+  {
+   "game_id": "wa30-ee6fef47",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    355,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 355,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.06,
+   "agent": "random",
+   "seed": 0
+  },
+  {
+   "game_id": "wa30-ee6fef47",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    355,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 355,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.04,
+   "agent": "random",
+   "seed": 1
+  },
+  {
+   "game_id": "wa30-ee6fef47",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    355,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 355,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.04,
+   "agent": "random",
+   "seed": 2
+  },
+  {
+   "game_id": "cn04-2fe56bfb",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    145,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 145,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.15,
+   "agent": "random-obj",
+   "seed": 0
+  },
+  {
+   "game_id": "cn04-2fe56bfb",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    145,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 145,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.15,
+   "agent": "random-obj",
+   "seed": 1
+  },
+  {
+   "game_id": "cn04-2fe56bfb",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    145,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 145,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.18,
+   "agent": "random-obj",
+   "seed": 2
+  },
+  {
+   "game_id": "lp85-305b61c3",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    85,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 85,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.62,
+   "agent": "random-obj",
+   "seed": 0
+  },
+  {
+   "game_id": "lp85-305b61c3",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    85,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 85,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.43,
+   "agent": "random-obj",
+   "seed": 1
+  },
+  {
+   "game_id": "lp85-305b61c3",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    85,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 85,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.43,
+   "agent": "random-obj",
+   "seed": 2
+  },
+  {
+   "game_id": "m0r0-492f87ba",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    150,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 150,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.16,
+   "agent": "random-obj",
+   "seed": 0
+  },
+  {
+   "game_id": "m0r0-492f87ba",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    150,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 150,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.16,
+   "agent": "random-obj",
+   "seed": 1
+  },
+  {
+   "game_id": "m0r0-492f87ba",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    150,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 150,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.2,
+   "agent": "random-obj",
+   "seed": 2
+  },
+  {
+   "game_id": "r11l-495a7899",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    8,
+    165,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [
+    1.15,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 4.761904761904762,
+   "actions": 173,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 1.05,
+   "agent": "random-obj",
+   "seed": 0
+  },
+  {
+   "game_id": "r11l-495a7899",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    86,
+    165,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [
+    0.06544077879935101,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.3116227561873857,
+   "actions": 251,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 1.76,
+   "agent": "random-obj",
+   "seed": 1
+  },
+  {
+   "game_id": "r11l-495a7899",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    18,
+    165,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [
+    1.15,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 4.761904761904762,
+   "actions": 183,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 1.13,
+   "agent": "random-obj",
+   "seed": 2
+  },
+  {
+   "game_id": "sb26-7fbdac44",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 90,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.25,
+   "agent": "random-obj",
+   "seed": 0
+  },
+  {
+   "game_id": "sb26-7fbdac44",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 90,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.28,
+   "agent": "random-obj",
+   "seed": 1
+  },
+  {
+   "game_id": "sb26-7fbdac44",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 90,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.34,
+   "agent": "random-obj",
+   "seed": 2
+  },
+  {
+   "game_id": "sp80-589a99af",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    194,
+    290,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [
+    0.040413433946221704,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.1924449235534367,
+   "actions": 484,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.73,
+   "agent": "random-obj",
+   "seed": 0
+  },
+  {
+   "game_id": "sp80-589a99af",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    195,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 195,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.25,
+   "agent": "random-obj",
+   "seed": 1
+  },
+  {
+   "game_id": "sp80-589a99af",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    195,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 195,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.27,
+   "agent": "random-obj",
+   "seed": 2
+  },
+  {
+   "game_id": "tn36-ef4dde99",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 1.0,
+   "agent": "random-obj",
+   "seed": 0
+  },
+  {
+   "game_id": "tn36-ef4dde99",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.9,
+   "agent": "random-obj",
+   "seed": 1
+  },
+  {
+   "game_id": "tn36-ef4dde99",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 1.2,
+   "agent": "random-obj",
+   "seed": 2
+  },
+  {
+   "game_id": "tu93-0768757b",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 95,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.02,
+   "agent": "random-obj",
+   "seed": 0
+  },
+  {
+   "game_id": "tu93-0768757b",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 95,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.02,
+   "agent": "random-obj",
+   "seed": 1
+  },
+  {
+   "game_id": "tu93-0768757b",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 95,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.03,
+   "agent": "random-obj",
+   "seed": 2
+  },
+  {
+   "game_id": "vc33-5430563c",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    22,
+    90,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [
+    0.1012396694214876,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.36157024793388426,
+   "actions": 112,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.57,
+   "agent": "random-obj",
+   "seed": 0
+  },
+  {
+   "game_id": "vc33-5430563c",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    29,
+    90,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [
+    0.0582639714625446,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.20808561236623072,
+   "actions": 119,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.63,
+   "agent": "random-obj",
+   "seed": 1
+  },
+  {
+   "game_id": "vc33-5430563c",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    35,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 35,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.18,
+   "agent": "random-obj",
+   "seed": 2
+  },
+  {
+   "game_id": "wa30-ee6fef47",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    355,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 355,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.04,
+   "agent": "random-obj",
+   "seed": 0
+  },
+  {
+   "game_id": "wa30-ee6fef47",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    355,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 355,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.04,
+   "agent": "random-obj",
+   "seed": 1
+  },
+  {
+   "game_id": "wa30-ee6fef47",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    355,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 355,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.06,
+   "agent": "random-obj",
+   "seed": 2
+  },
+  {
+   "game_id": "cn04-2fe56bfb",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    145,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 145,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.59,
+   "agent": "explorer",
+   "seed": 0
+  },
+  {
+   "game_id": "cn04-2fe56bfb",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    145,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 145,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.72,
+   "agent": "explorer",
+   "seed": 1
+  },
+  {
+   "game_id": "cn04-2fe56bfb",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    145,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 145,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.58,
+   "agent": "explorer",
+   "seed": 2
+  },
+  {
+   "game_id": "lp85-305b61c3",
+   "levels": 8,
+   "levels_completed": 1,
+   "level_actions": [
+    69,
+    190,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    0.060701533291325355,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.16861537025368153,
+   "actions": 259,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.96,
+   "agent": "explorer",
+   "seed": 0
+  },
+  {
+   "game_id": "lp85-305b61c3",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    85,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 85,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.07,
+   "agent": "explorer",
+   "seed": 1
+  },
+  {
+   "game_id": "lp85-305b61c3",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    85,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 85,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.06,
+   "agent": "explorer",
+   "seed": 2
+  },
+  {
+   "game_id": "m0r0-492f87ba",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    150,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 150,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.45,
+   "agent": "explorer",
+   "seed": 0
+  },
+  {
+   "game_id": "m0r0-492f87ba",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    150,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 150,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.4,
+   "agent": "explorer",
+   "seed": 1
+  },
+  {
+   "game_id": "m0r0-492f87ba",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    150,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 150,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.56,
+   "agent": "explorer",
+   "seed": 2
+  },
+  {
+   "game_id": "r11l-495a7899",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    80,
+    165,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [
+    0.07562500000000001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.36011904761904767,
+   "actions": 245,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 1.77,
+   "agent": "explorer",
+   "seed": 0
+  },
+  {
+   "game_id": "r11l-495a7899",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    103,
+    165,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [
+    0.045621642002073706,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.2172459142955891,
+   "actions": 268,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 1.85,
+   "agent": "explorer",
+   "seed": 1
+  },
+  {
+   "game_id": "r11l-495a7899",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    71,
+    165,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [
+    0.09601269589367188,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.45720331377938994,
+   "actions": 236,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 1.33,
+   "agent": "explorer",
+   "seed": 2
+  },
+  {
+   "game_id": "sb26-7fbdac44",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 90,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.16,
+   "agent": "explorer",
+   "seed": 0
+  },
+  {
+   "game_id": "sb26-7fbdac44",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 90,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.19,
+   "agent": "explorer",
+   "seed": 1
+  },
+  {
+   "game_id": "sb26-7fbdac44",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 90,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.17,
+   "agent": "explorer",
+   "seed": 2
+  },
+  {
+   "game_id": "sp80-589a99af",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    195,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 195,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 1.0,
+   "agent": "explorer",
+   "seed": 0
+  },
+  {
+   "game_id": "sp80-589a99af",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    195,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 195,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.81,
+   "agent": "explorer",
+   "seed": 1
+  },
+  {
+   "game_id": "sp80-589a99af",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    95,
+    290,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [
+    0.16853185595567868,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.8025326474079938,
+   "actions": 385,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 1.9,
+   "agent": "explorer",
+   "seed": 2
+  },
+  {
+   "game_id": "tn36-ef4dde99",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 1.06,
+   "agent": "explorer",
+   "seed": 0
+  },
+  {
+   "game_id": "tn36-ef4dde99",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.93,
+   "agent": "explorer",
+   "seed": 1
+  },
+  {
+   "game_id": "tn36-ef4dde99",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.92,
+   "agent": "explorer",
+   "seed": 2
+  },
+  {
+   "game_id": "tu93-0768757b",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 95,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.04,
+   "agent": "explorer",
+   "seed": 0
+  },
+  {
+   "game_id": "tu93-0768757b",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 95,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.04,
+   "agent": "explorer",
+   "seed": 1
+  },
+  {
+   "game_id": "tu93-0768757b",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 95,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.03,
+   "agent": "explorer",
+   "seed": 2
+  },
+  {
+   "game_id": "vc33-5430563c",
+   "levels": 7,
+   "levels_completed": 1,
+   "level_actions": [
+    17,
+    90,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [
+    0.1695501730103806,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.6055363321799307,
+   "actions": 107,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.57,
+   "agent": "explorer",
+   "seed": 0
+  },
+  {
+   "game_id": "vc33-5430563c",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    35,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 35,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.18,
+   "agent": "explorer",
+   "seed": 1
+  },
+  {
+   "game_id": "vc33-5430563c",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    35,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 35,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.16,
+   "agent": "explorer",
+   "seed": 2
+  },
+  {
+   "game_id": "wa30-ee6fef47",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    355,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 355,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.08,
+   "agent": "explorer",
+   "seed": 0
+  },
+  {
+   "game_id": "wa30-ee6fef47",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    355,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 355,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.07,
+   "agent": "explorer",
+   "seed": 1
+  },
+  {
+   "game_id": "wa30-ee6fef47",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    355,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 355,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.08,
+   "agent": "explorer",
+   "seed": 2
+  },
+  {
+   "game_id": "cn04-2fe56bfb",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    145,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 145,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.16,
+   "agent": "learner",
+   "seed": 0
+  },
+  {
+   "game_id": "cn04-2fe56bfb",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    145,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 145,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.26,
+   "agent": "learner",
+   "seed": 1
+  },
+  {
+   "game_id": "cn04-2fe56bfb",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    145,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 145,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.25,
+   "agent": "learner",
+   "seed": 2
+  },
+  {
+   "game_id": "lp85-305b61c3",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    85,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 85,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.27,
+   "agent": "learner",
+   "seed": 0
+  },
+  {
+   "game_id": "lp85-305b61c3",
+   "levels": 8,
+   "levels_completed": 1,
+   "level_actions": [
+    13,
+    190,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    1.15,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 2.7777777777777777,
+   "actions": 203,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.62,
+   "agent": "learner",
+   "seed": 1
+  },
+  {
+   "game_id": "lp85-305b61c3",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    85,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 85,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.18,
+   "agent": "learner",
+   "seed": 2
+  },
+  {
+   "game_id": "m0r0-492f87ba",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    150,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 150,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.15,
+   "agent": "learner",
+   "seed": 0
+  },
+  {
+   "game_id": "m0r0-492f87ba",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    150,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 150,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.15,
+   "agent": "learner",
+   "seed": 1
+  },
+  {
+   "game_id": "m0r0-492f87ba",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    150,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 150,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.15,
+   "agent": "learner",
+   "seed": 2
+  },
+  {
+   "game_id": "r11l-495a7899",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    20,
+    165,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [
+    1.15,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 4.761904761904762,
+   "actions": 185,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.56,
+   "agent": "learner",
+   "seed": 0
+  },
+  {
+   "game_id": "r11l-495a7899",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    16,
+    165,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [
+    1.15,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 4.761904761904762,
+   "actions": 181,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.47,
+   "agent": "learner",
+   "seed": 1
+  },
+  {
+   "game_id": "r11l-495a7899",
+   "levels": 6,
+   "levels_completed": 1,
+   "level_actions": [
+    5,
+    165,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [
+    1.15,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 4.761904761904762,
+   "actions": 170,
+   "invalid": 0,
+   "end": "budget on level 2",
+   "seconds": 0.58,
+   "agent": "learner",
+   "seed": 2
+  },
+  {
+   "game_id": "sb26-7fbdac44",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 90,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.19,
+   "agent": "learner",
+   "seed": 0
+  },
+  {
+   "game_id": "sb26-7fbdac44",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 90,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.26,
+   "agent": "learner",
+   "seed": 1
+  },
+  {
+   "game_id": "sb26-7fbdac44",
+   "levels": 8,
+   "levels_completed": 0,
+   "level_actions": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 90,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.28,
+   "agent": "learner",
+   "seed": 2
+  },
+  {
+   "game_id": "sp80-589a99af",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    195,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 195,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 1.25,
+   "agent": "learner",
+   "seed": 0
+  },
+  {
+   "game_id": "sp80-589a99af",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    195,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 195,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 1.06,
+   "agent": "learner",
+   "seed": 1
+  },
+  {
+   "game_id": "sp80-589a99af",
+   "levels": 6,
+   "levels_completed": 0,
+   "level_actions": [
+    195,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 195,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 1.11,
+   "agent": "learner",
+   "seed": 2
+  },
+  {
+   "game_id": "tn36-ef4dde99",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.61,
+   "agent": "learner",
+   "seed": 0
+  },
+  {
+   "game_id": "tn36-ef4dde99",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.55,
+   "agent": "learner",
+   "seed": 1
+  },
+  {
+   "game_id": "tn36-ef4dde99",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 160,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.61,
+   "agent": "learner",
+   "seed": 2
+  },
+  {
+   "game_id": "tu93-0768757b",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 95,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 2.06,
+   "agent": "learner",
+   "seed": 0
+  },
+  {
+   "game_id": "tu93-0768757b",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 95,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 2.33,
+   "agent": "learner",
+   "seed": 1
+  },
+  {
+   "game_id": "tu93-0768757b",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 95,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 2.45,
+   "agent": "learner",
+   "seed": 2
+  },
+  {
+   "game_id": "vc33-5430563c",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    35,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 35,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.09,
+   "agent": "learner",
+   "seed": 0
+  },
+  {
+   "game_id": "vc33-5430563c",
+   "levels": 7,
+   "levels_completed": 2,
+   "level_actions": [
+    11,
+    45,
+    220,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [
+    0.4049586776859504,
+    0.16000000000000003,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 2.5891381345926803,
+   "actions": 276,
+   "invalid": 0,
+   "end": "budget on level 3",
+   "seconds": 0.58,
+   "agent": "learner",
+   "seed": 1
+  },
+  {
+   "game_id": "vc33-5430563c",
+   "levels": 7,
+   "levels_completed": 0,
+   "level_actions": [
+    35,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 35,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 0.05,
+   "agent": "learner",
+   "seed": 2
+  },
+  {
+   "game_id": "wa30-ee6fef47",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    355,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 355,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 1.4,
+   "agent": "learner",
+   "seed": 0
+  },
+  {
+   "game_id": "wa30-ee6fef47",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    355,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 355,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 1.4,
+   "agent": "learner",
+   "seed": 1
+  },
+  {
+   "game_id": "wa30-ee6fef47",
+   "levels": 9,
+   "levels_completed": 0,
+   "level_actions": [
+    355,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "baseline": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 0.0,
+   "actions": 355,
+   "invalid": 0,
+   "end": "budget on level 1",
+   "seconds": 1.33,
+   "agent": "learner",
+   "seed": 2
+  }
+ ]
+}
