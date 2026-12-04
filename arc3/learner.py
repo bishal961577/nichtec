@@ -23,6 +23,7 @@ ARROWS = (1, 2, 3, 4)
 
 class Learner:
     name = "learner"
+    follow_by_place = False      # following the player by its expected place when no clean region matches (off: dev)
 
     def start(self, obs, n_levels, seed):
         self.rng = random.Random(f"{self.name}-{seed}")
@@ -32,6 +33,7 @@ class Learner:
         self.player_sig = None
         self.companions = set()      # signatures that move together with the player (parts of its body)
         self.player_pos = None       # where the player's piece was last seen
+        self.meter = None            # cells of meters and counters (they change a little on every move)
         self.floor = Counter()       # colours the player has stood on or passed over
         self.wall = Counter()        # colours in the way when a move did nothing
         self.win_colors = Counter()  # colours of the objects reached just before a level ended
@@ -50,12 +52,16 @@ class Learner:
         self.touched = Counter()     # target key -> visits that did not end the level
         self.changers = []           # target keys whose visit changed something away from the player
         self.goal_tries = 0
+        self.goal_key = None         # the target that should end the level once something else has been changed
+        self.spots = []              # player positions where standing changed something elsewhere (a key, a dial)
+        self.last_kind = None
         self.probe = [a for a in obs.available if a not in (RESET, CLICK, 7)]
         self.blocked = set()         # (player pos, action) that did nothing
         self.visited = set()         # target keys already reached on this level
         self.plan = deque()
         self.target = None
         self.clicked = set()         # (screen key, click point) already tried
+        self.clicks_here = Counter() # clicks per object (colour, place) on this level
         self.last_target_color = None
         self.stuck = 0
 
@@ -83,12 +89,43 @@ class Learner:
                 self.step_of[a] = d
                 self.guessed.add(a)
 
-    def player(self, objs):
+    def shape_change(self, mask):
+        """True if something changed away from the player that is not a meter. A meter (an energy bar, a move counter)
+        is learned as the places where only a few cells change on ordinary moves; those places are ignored."""
+        from scipy import ndimage
+        n = int(mask.sum())
+        if n == 0:
+            return False
+        if self.meter is None:
+            self.meter = np.zeros_like(mask)
+        if n <= 4:                                   # a trickle: part of a meter
+            self.meter |= ndimage.binary_dilation(mask, iterations=1)
+            return False
+        return int((mask & ~self.meter).sum()) >= 4
+
+    def fits(self, frame, pos):
+        """Share of the player's shape cells that show the player's colour at pos."""
+        col, (hh, ww), raw = self.player_sig
+        m = np.frombuffer(raw, np.uint8).reshape(hh, ww).astype(bool)
+        r, c = pos
+        if r < 0 or c < 0 or r + hh > frame.shape[0] or c + ww > frame.shape[1]:
+            return 0.0
+        return float((frame[r:r + hh, c:c + ww][m] == col).mean())
+
+    def ghost(self, pos):
+        """An object standing for the player at pos (when it overlaps something and is not a clean region)."""
+        col, (hh, ww), raw = self.player_sig
+        rows, cols = np.nonzero(np.frombuffer(raw, np.uint8).reshape(hh, ww))
+        return P.Obj(col, rows + pos[0], cols + pos[1])
+
+    def player(self, objs, frame=None):
         """The player's piece: the copy of its signature nearest to where it was last seen."""
         if self.player_sig is None:
             return None
         hits = [o for o in objs if o.sig == self.player_sig]
         if not hits:
+            if frame is not None and self.player_pos is not None and self.fits(frame, self.player_pos) >= 0.5:
+                return self.ghost(self.player_pos)
             return None
         if len(hits) == 1 or self.player_pos is None:
             return hits[0] if len(hits) == 1 else None
@@ -105,7 +142,7 @@ class Learner:
             return 1
         return 0
 
-    def targets(self, frame, objs, me):
+    def targets(self, frame, objs, me, include_visited=False):
         """Salient objects: not background, not the player, not floor colour, not huge. Ranked: kinds that ended a
         level before, then objects shaped like the player (a slot, an outline, a lock), then rare colours, then small."""
         bg = P.background(frame)
@@ -120,13 +157,13 @@ class Learner:
             if self.wall[o.color] > 2 and self.win_colors[o.color] == 0 and sim < 2 and o.size > 12:
                 continue
             key = (o.color, o.r0 // 3, o.c0 // 3)
-            if key in self.visited:
+            if key in self.visited and not include_visited:
                 continue
             out.append((-self.win_colors[o.color], -sim, counts[o.color], o.size, key, o))
         out.sort(key=lambda t: t[:4])
         return [(k, o) for _, _, _, _, k, o in out]
 
-    def route(self, frame, me, goal):
+    def route(self, frame, me, goal, spot=None):
         """Shortest sequence of learned moves from the player's position to touch the goal object's box."""
         h, w = frame.shape
         parts = [me] + [o for o in P.objects(frame) if o.sig in self.companions and
@@ -156,24 +193,35 @@ class Learner:
             r, c = p[0] + off[0], p[1] + off[1]
             if r < 0 or c < 0 or r + ph > h or c + pw > w:
                 return False
-            if on_goal(p):
+            if spot is None and on_goal(p):
                 return True
             region = frame[r:r + ph, c:c + pw]
             cols = set(np.unique(region).tolist())
             return not any(self.wall[x] > 2 and self.floor[x] == 0 for x in cols)
 
+        def path_to(x):
+            path = []
+            while first[x] is not None:
+                a, prevp = first[x]
+                path.append(a)
+                x = prevp
+            return path[::-1]
+
+        # prefer stepping onto the target (a changer acts only when stood on); else stop beside it
         q, first, seen = deque([start]), {start: None}, {start}
-        n = 0
+        n, beside = 0, None
         while q and n < 4000:
             p = q.popleft()
             n += 1
-            if p != start and touches(p):
-                path, x = [], p
-                while first[x] is not None:
-                    a, prevp = first[x]
-                    path.append(a)
-                    x = prevp
-                return path[::-1]
+            if spot is not None:
+                if p == spot and p != start:
+                    return path_to(p)
+            elif p != start and (on_goal(p) if (not overlay and goal.size <= 5) else touches(p)):
+                return path_to(p)
+            if spot is None and p != start and beside is None and touches(p):
+                beside = p
+                if overlay or goal.size > 5:            # small items are stepped on; bigger things are reached
+                    return path_to(p)
             for a, (dr, dc) in self.step_of.items():
                 if (p, a) in self.blocked:
                     continue
@@ -183,7 +231,7 @@ class Learner:
                 seen.add(nxt)
                 first[nxt] = (a, p)
                 q.append(nxt)
-        return None
+        return path_to(beside) if beside is not None else None
 
     # ------------------------------------------------------------------ acting
     def act(self, obs):
@@ -204,7 +252,7 @@ class Learner:
         if self.probe:
             return self.probe.pop(0), None, None
         objs = P.objects(obs.frame)
-        me = self.player(objs)
+        me = self.player(objs, obs.frame)
         if self.step_of and me is not None:
             a = self.navigate(obs, objs, me)
             if a is not None:
@@ -226,13 +274,53 @@ class Learner:
             if 5 in obs.available and self.interact_ok and self.touched[k] <= 1:
                 self.last_interact = True
                 return 5, None, None
-        for k, o in self.targets(obs.frame, objs, me)[:12]:
+        ranked = self.targets(obs.frame, objs, me, include_visited=True)
+        if self.goal_key is None and self.touched:   # the goal: the best-ranked target reached without ending the level
+            for k, o in ranked:
+                if self.touched[k] and k not in self.changers:
+                    self.goal_key = k
+                    break
+        for k, o in [(k, o) for k, o in ranked if k not in self.visited][:12]:
             path = self.route(obs.frame, me, o)
             if path:
                 self.target = (k, o.color)
                 self.plan = deque(path[1:])
                 return path[0], None, None
             self.visited.add(k)                      # unreachable for now
+        # every target tried once: if a changer and a goal are known, alternate between them
+        if self.spots and self.goal_key is not None and self.goal_tries < 8:
+            # stand on a change spot, then try the goal again
+            goal = [o for k, o in ranked if k == self.goal_key]
+            if self.last_kind != "spot":
+                spot = self.spots[self.goal_tries % len(self.spots)]
+                path = self.route(obs.frame, me, me, spot=spot)
+                if path:
+                    self.last_kind = "spot"
+                    self.plan = deque(path[1:])
+                    return path[0], None, None
+            if goal:
+                path = self.route(obs.frame, me, goal[0])
+                if path:
+                    self.last_kind = "goal"
+                    self.goal_tries += 1
+                    self.target = (self.goal_key, goal[0].color)
+                    self.plan = deque(path[1:])
+                    return path[0], None, None
+            self.goal_tries += 1
+        if self.changers and self.goal_key is not None and self.goal_tries < 8:
+            # a changer and a goal are known: alternate, change something then try the goal again
+            want = self.goal_key if self.last_kind == "changer" else self.changers[self.goal_tries % len(self.changers)]
+            for k, o in ranked:
+                if k == want:
+                    path = self.route(obs.frame, me, o)
+                    if path:
+                        self.last_kind = "goal" if want == self.goal_key else "changer"
+                        if self.last_kind == "goal":
+                            self.goal_tries += 1
+                        self.target = (k, o.color)
+                        self.plan = deque(path[1:])
+                        return path[0], None, None
+            self.goal_tries += 1
         self.visited = {k for k in self.visited if k in self.changers}   # re-try the goals; visit changers again first
         if self.changers:
             self.visited.difference_update(self.changers)
@@ -253,11 +341,13 @@ class Learner:
             if (key, pt) in self.clicked:
                 continue
             score = self.click_good[o.color] - 0.5 * self.click_bad[o.color]
-            cands.append((-score, o.size, self.rng.random(), pt, o.color))
+            cands.append((self.clicks_here[(o.color, pt[0] // 4, pt[1] // 4)], -score, o.size, self.rng.random(), pt,
+                          o.color))
         if not cands:
             return CLICK, self.rng.randrange(64), self.rng.randrange(64)
-        cands.sort()
-        _, _, _, (x, y), col = cands[0]
+        cands.sort()                                 # things not yet clicked on this level first
+        *_, (x, y), col = cands[0]
+        self.clicks_here[(col, x // 4, y // 4)] += 1
         self.clicked.add((key, (x, y)))
         self._click_color = col
         return CLICK, x, y
@@ -291,10 +381,18 @@ class Learner:
         if a in (5, 7):
             return
         if mv:
-            sig, pos, d = max(mv, key=lambda m: (m[0] == self.player_sig, len(m[0][2])))
+            known = self.step_of.get(a) if a not in self.guessed else None
+            sig, pos, d = max(mv, key=lambda m: (m[0] == self.player_sig, known is not None and m[2] == known,
+                                                 self.player_pos is not None and m[1] == self.player_pos,
+                                                 len(m[0][2])))
             if self.player_sig is None:
                 self.player_sig = sig
             if sig != self.player_sig:
+                return
+            if known is not None and d != known and self.player_pos is not None:
+                # a jump that is not this key's step: a respawn or teleport, not a move; nothing to learn from it
+                self.player_pos = (pos[0] + d[0], pos[1] + d[1])
+                self.last_kind = None
                 return
             self.learn_step(a, d)
             self.player_pos = (pos[0] + d[0], pos[1] + d[1])
@@ -313,11 +411,24 @@ class Learner:
                 box = np.zeros_like(diff)
                 rr0, cc0 = min(r, r + d[0]) - 2, min(c, c + d[1]) - 2
                 box[max(0, rr0):r + max(0, d[0]) + h + 2, max(0, cc0):c + max(0, d[1]) + w + 2] = True
-                far = int((diff & ~box).sum())
-                if far > 6 and self.target[0] not in self.changers:
+                far = self.shape_change(diff & ~box)
+                if far and self.target[0] not in self.changers:
                     self.changers.append(self.target[0])
+            box = np.zeros_like(diff)
+            box[max(0, min(r, r + d[0]) - 2):max(r, r + d[0]) + h + 2, max(0, min(c, c + d[1]) - 2):max(c, c + d[1]) + w + 2] = True
+            if self.shape_change(diff & ~box):       # standing here changed something elsewhere: a change spot
+                spot = (r + d[0], c + d[1])
+                if spot not in self.spots:
+                    self.spots.append(spot)
+        elif self.follow_by_place and self.player_sig is not None and a in self.step_of and self.player_pos is not None and \
+                self.fits(obs.frame, (self.player_pos[0] + self.step_of[a][0], self.player_pos[1] + self.step_of[a][1])) >= 0.6 \
+                and self.fits(obs.frame, self.player_pos) < 0.6:
+            # moved onto something (no clean region to match): follow it by its expected place
+            d = self.step_of[a]
+            r, c = self.player_pos
+            self.player_pos = (r + d[0], c + d[1])
         elif self.player_sig is not None and a in self.step_of:
-            me = self.player(po)
+            me = self.player(po, prev.frame)
             if me is not None:
                 self.blocked.add((me.pos, a))
                 self.plan.clear()

@@ -109,3 +109,45 @@ week 1.
    the change until the goal accepts (ls20 level 2: make the key match the lock).
 3. **Make it match:** for click puzzles, find a reference pattern on screen and click until the grid matches it.
 4. Carry each game's learned rules into its next level, where the score is.
+
+## Week 3 result: level-2 mechanisms, and a held-out setback (`results/arc3/week3/`)
+
+| Learner | Dev (15 games) | **Held-out (10 games)** |
+|---|---|---|
+| week 2 | 0.469% | **0.655%** |
+| week 3 | **0.536%** | 0.476% |
+
+**On the dev games it improved; on the held-out games it got worse.** Week 2 had completed level 1 of lp85 (one seed
+of three), vc33 (one seed, two levels) and r11l (all three). Week 3 completes only r11l (all three, in 5-14 moves
+against the human's 22). Three seeds and ten games are noisy, and week 2's extra levels came on single seeds, but the
+honest reading is that week 3's changes did not generalise. The held-out games were not looked at, and nothing is
+being tuned to recover them. Week 2's agent stays in the history (commit d01cf8a).
+
+**What changed in week 3 (all general):**
+- **Change spots:** the agent remembers where standing changed something away from it (a key turning, a dial), and
+  once every target has been tried it alternates: stand on the spot, then try the goal again. It ignores meters (an
+  energy bar or move counter, learned as places where only a few cells change on ordinary moves) and respawns (a jump
+  that is not a key's step). On ls20 level 2 it now finds the right spot (the plus that turns the key). It still fails
+  that level, because its energy runs out between the plus and the lock: the level needs the energy pickups too.
+- **Clicks:** objects not yet clicked on this level come first. This solved lf52 level 1 on all three dev seeds, two of
+  them faster than the human (17 and 23 moves against 32).
+- **Small items are stepped on, bigger things are reached.**
+- **Tried and dropped, by dev score:** following the player by its expected place when it overlaps something. It is
+  more correct (in ka59 the old code wrongly read "touching the other piece" as a wall), yet slowed ka59 from 30 to 44
+  moves; dev score 0.446% with it, 0.536% without.
+
+**Still no level 2 anywhere.**
+
+**Lessons for the method:**
+- Hand-writing one mechanism at a time (keys, slots, gates, energy) is slow, and gains on the games I study do not
+  carry over reliably. That is the same "toy wins, real losses" pattern as before, now in miniature.
+- Three seeds are too few to see effects of this size. **From week 4, every score uses 10 seeds** (fixed now, before
+  any week 4 run).
+
+## Next: week 4, learning the game's rules from its own play
+
+Instead of writing more mechanisms by hand, let the agent learn a model of each game from its own moves: a small
+network, trained on the CPU while it plays, that predicts which actions and which click points change the screen and
+how. The agent then prefers actions its model expects to matter, the way the strongest early ARC-AGI-3 agents did
+(the ARC-AGI-3 paper describes action-effect prediction and graph exploration). This is learning by doing in the
+literal sense: the agent's own experience becomes its knowledge of the game, carried into the next level.
